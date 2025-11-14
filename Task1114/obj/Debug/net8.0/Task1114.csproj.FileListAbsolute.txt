@@ -1,0 +1,14 @@
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\bin\Debug\net8.0\Task1114.exe
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\bin\Debug\net8.0\Task1114.deps.json
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\bin\Debug\net8.0\Task1114.runtimeconfig.json
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\bin\Debug\net8.0\Task1114.dll
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\bin\Debug\net8.0\Task1114.pdb
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\Task1114.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\Task1114.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\Task1114.AssemblyInfo.cs
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\Task1114.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\Task1114.dll
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\refint\Task1114.dll
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\Task1114.pdb
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\Task1114.genruntimeconfig.cache
+C:\Users\student\Desktop\map201\ruhin`s task\Task1114\Task1114\obj\Debug\net8.0\ref\Task1114.dll
